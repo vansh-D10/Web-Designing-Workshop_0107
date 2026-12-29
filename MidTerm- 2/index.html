@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile Card</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a8e6ef, #d9f5ff);
+    padding: 20px;
+}
+
+.card {
+    width: 360px;
+    max-width: 100%;
+    background: #f1fbff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 140px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #b7d9e7;
+    background: #d5eaf3;
+}
+
+.name {
+    background: #7e1414;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.details {
+    text-align: left;
+    padding: 0 8px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.details p {
+    margin: 14px 0;
+}
+
+.icon {
+    display: inline-block;
+    width: 28px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #9cb6c4;
+}
+
+.about-title {
+    background: #c4e1ed;
+    color: #243e50;
+    padding: 9px;
+    border-radius: 6px;
+    margin: 15px 0 10px;
+    font-size: 21px;
+}
+
+.about {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #263c4a;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="photomy.png" alt="My profile photo" class="profile-photo">
+
+    <h2 class="name">VANSH TYAGI</h2>
+
+    <div class="details">
+
+        <p><span class="icon">▣</span>
+            <b>Roll No:</b> 2026B02310107
+        </p>
+
+        <p><span class="icon">🎓</span>
+            <b>Branch:</b> ELCE
+        </p>
+
+        <p><span class="icon">✉</span>
+            <b>Email:</b> vanshtyagi686@gmail.com
+        </p>
+
+    </div>
+
+    <hr>
+
+    <h3 class="about-title">About Me</h3>
+
+    <p class="about">
+        I am a Electrical Engineering student who enjoys
+        coding and learning new technologies.
+    </p>
+
+</div>
+
+</body>
+</html>
